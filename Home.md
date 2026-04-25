@@ -1,10 +1,10 @@
-Welcome to the Semantically-enabled AFrame D&D 3D Map of the Sword Coast wiki!
+Welcome to the Semantically-Enabled AFrame D&D 3D Map of the Sword Coast wiki!
 
 ***
 
 # Project Overview
 
-A-Frame Semantic Mapping Engine is an interactive 3D web application that integrates geospatial visualization with semantic web technologies. The system allows users to explore a virtual map (e.g., a D&D world) where Points of Interest (POIs) are dynamically linked to a knowledge graph stored in a SPARQL endpoint.
+Semantic-enabled A-Frame.io Mapping Engine is an interactive 3D web application that integrates geospatial visualization with semantic web technologies. The system allows users to explore a virtual map (e.g., a D&D world) where Points of Interest (POIs) are dynamically linked to a knowledge graph stored in a SPARQL endpoint.
 
 Users can click on objects in a 3D environment to retrieve structured semantic data and visualize relationships as an interactive graph, bridging GIS, ontology modeling, and real-time web rendering.
 
