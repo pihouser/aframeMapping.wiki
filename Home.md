@@ -22,6 +22,7 @@ Users can click on objects in a 3D environment to retrieve structured semantic d
 * GIS + Knowledge Graph systems
 * Educational tools
 * Game world intelligence systems
+* Responsive formatting for mobile VR and headsets
 
 # Core Features
 * 3D Map Rendering
