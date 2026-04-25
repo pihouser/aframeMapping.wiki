@@ -1,0 +1,2 @@
+<img width="589" height="282" alt="Screenshot 2026-04-24 205719" src="https://github.com/user-attachments/assets/f79092f7-ba99-4827-920d-51e6f7688cbd" />
+Screenshot of Semantically-enabled AFrame 3D D&D Map of the Sword Coast.
