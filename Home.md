@@ -59,15 +59,15 @@ Users can click on objects in a 3D environment to retrieve structured semantic d
 # Architecture Overview
 
 User Interaction (A-Frame Cursor)
-        ↓
+        →
 semantic-trigger.js (event handler)
-        ↓
+        →
 SPARQL Query (HTTPS → Fuseki)
-        ↓
+        →
 JSON Response (bindings)
-        ↓
+        →
 HUD Display + semantic-graph.js
-        ↓
+        →
 3D Graph Rendering (nodes + edges)
 
 # Key Components
