@@ -8,7 +8,7 @@ A-Frame Semantic Mapping Engine is an interactive 3D web application that integr
 
 Users can click on objects in a 3D environment to retrieve structured semantic data and visualize relationships as an interactive graph, bridging GIS, ontology modeling, and real-time web rendering.
 
-** Primary Goals**
+# **Primary Goals**
 * Integrate 3D spatial environments with semantic knowledge graphs
 * Enable interactive querying of ontology-backed data via user actions
 * Provide a visual interface for exploring relationships between entities
