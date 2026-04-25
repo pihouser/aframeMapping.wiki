@@ -1,4 +1,4 @@
-Welcome to the AFrame D&D 3D Mapping of the Sword Coast wiki!
+Welcome to the Semantically-enabled AFrame D&D 3D Map of the Sword Coast wiki!
 
 ***
 
